@@ -779,7 +779,7 @@
     me.done += 1;
     me.reviews.unshift({
       by: u.name, stars: 5, skill: s.myTeach,
-      text: me.name + ' 很会讲「' + s.myTeach + '」，一节课就上手了！'
+      text: me.name + '很会讲「' + s.myTeach + '」，一节课就上手了！'
     });
 
     save();
