@@ -253,7 +253,8 @@ svg { display: block; }
 .user-card:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(22, 32, 29, 0.05), 0 22px 44px -20px rgba(22, 32, 29, 0.3); }
 .user-card-top { display: flex; align-items: center; gap: 10px; }
 .user-card-top b { font-size: 15px; display: block; line-height: 1.2; }
-.user-card-top small { color: var(--muted); }
+.user-card-top small { color: var(--muted); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.user-card-top .badge { flex: none; }
 .user-card p.tagline { font-size: 12.5px; color: var(--ink-2); }
 .user-card .chips-row { gap: 5px; }
 
@@ -399,6 +400,14 @@ svg { display: block; }
 }
 @media (max-width: 720px) {
   .nav-links { display: none; }
+  .profile-hero { position: relative; flex-wrap: wrap; gap: 12px; }
+  .profile-hero .avatar-xl { width: 60px; height: 60px; font-size: 28px; }
+  .profile-hero .profile-main { flex: 1 1 100%; }
+  .profile-hero .ring { position: absolute; top: 14px; right: 14px; }
+  .profile-hero .ring svg { width: 50px; height: 50px; }
+  .profile-hero .ring-num { font-size: 13px; }
+  .stat { min-width: 88px; padding: 9px 13px; }
+  .stat b { font-size: 18px; }
   .page { padding: 18px 14px 104px; }
   .topbar-in { padding: 10px 14px; }
   .tabbar {
